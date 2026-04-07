@@ -1,0 +1,191 @@
+*{
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+} 
+.wikipedia-design{
+font-family: Arial, Helvetica, sans-serif;
+background: rgba(151, 146, 146, 0.253);
+color: black;
+height: 100%;
+width: 100%;
+
+}
+
+/* header */
+
+
+.top-header{
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 15px 25px;
+background-color: beige;
+border-bottom: 1px solid black;
+
+}
+
+/* left header */
+.left-header{
+display: flex;
+align-items: center;
+gap: 15px;
+}
+
+.logo{
+width:100px;
+height:100px;
+}
+.title-group h1{
+font-size: 25px;
+margin-bottom: 3px;
+}
+.title-group p{
+font-size: 14px;
+color: darkslategray;
+}
+
+/* right header */
+.right-header{
+display: flex;
+align-items: center;
+
+gap: 400px;
+
+}
+
+.search-box input{
+padding: 5px 10px;
+width: 300px;
+
+}
+/* .search-button button{
+padding: 5px 10px;
+width: 300px; 
+margin-left: 2px;
+cursor: pointer;}   */
+
+.header-buttons button{
+border: none;
+margin: 10px;
+cursor: pointer;
+}
+
+.header-buttons :hover{ color: red; background-color: burlywood; border-radius: 20%;}
+
+.notice{
+padding: 15px 20px;
+border-bottom: 1px solid;
+font-size: 15px;
+display: flex;
+align-items: center;
+justify-content: center;
+background: white;
+}
+
+/* main grid */
+.main-grid{
+display: grid;
+grid-template-columns: 20% 60% 20%;
+gap: 20px;
+line-height: 1.8;
+
+}
+
+ .sidebar{ 
+margin: 15px;
+/* border-right: solid thick; */
+padding: 15px;
+margin-top: 80px;
+line-height: 2.2;
+position: sticky;
+top: 0;
+overflow: scroll;
+ }
+
+
+ .article h1{ font-size: 50px; border-bottom: solid 2px black;}
+
+.article-menu{
+border-bottom: solid 1px black;
+display: flex;
+align-items: center;
+}
+.article-menu ul{
+    display: flex;
+    justify-items: center;
+align-items: center;
+gap: 100px;
+padding: 15px;
+}
+
+.article-menu a{
+margin-right: 12px;
+text-decoration: none;
+}
+
+.article-image{
+width: 250px;
+height: 200px;
+/* float:right; */
+margin: 15px;
+
+}
+
+.article-figure{
+float: right;
+border: 1px solid lightgray;
+text-align: center;
+margin: 5px;
+}
+
+.article-figure figcaption{
+font-size: 15px;
+padding: 5px;
+
+}
+
+
+li{list-style: none;}
+a{text-decoration: none;}
+
+
+.appearance{
+margin: 15px;
+padding: 15px;
+margin-top: 80px;
+line-height: 2.2;
+}
+.appearance p{
+font-size: 18px;
+
+}
+
+.hide{
+    border: none;
+    background-color: lightyellow;
+    border-radius: 20%;
+}
+.hide:hover{ background-color: bisque;
+color: brown;
+cursor: pointer;}
+
+/* footer */
+.article-footer{
+    width: 600px;
+margin: 10px;
+padding: 10px;
+display: flex;
+line-height: 1.5;
+}
+
+.footer h4{border-bottom: solid 1px black;}
+.article-footer p:hover{
+    color: brown;
+text-decoration: underline;
+
+}
+
+
+
+  

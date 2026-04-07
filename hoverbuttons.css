@@ -1,0 +1,31 @@
+/* .button{font-family: sans-serif;
+    height: 1000px;
+    width: 1000px;
+    display: flex;
+justify-content: center;
+align-items: center;
+
+background-color: none; */
+body{color: brown;
+font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+display: flex;
+align-items: center;
+justify-content: center;
+height: 100vh;
+background-color: aquamarine;
+}
+button{
+    background-color: none;
+    color: brown;
+border: 2px solid;
+padding: 1em 2em;
+font-style: 1em;
+transition: .25s;
+}
+button:hover{
+border-color: yellowgreen;
+color: indigo;
+box-shadow: 2px 2px 4px 3px ;
+transform: translateY(-.25em);
+cursor: pointer;
+}

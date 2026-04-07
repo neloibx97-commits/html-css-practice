@@ -1,0 +1,11 @@
+.greenest{height: 800px; width: 800px; background-color: pink;
+/* background:linear-gradient(to left red, blue); */
+padding: 2%;
+border-radius: 2%;}
+
+h1 {
+color:darkblue;
+background-color:lightgreen; }
+h1:hover {color: blueviolet;background-color: chartreuse; font-size: x-large; font-family: sans-serif;}
+
+button:hover{background-color: aquamarine; color: red;}

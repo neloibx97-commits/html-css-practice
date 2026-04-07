@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo</title>
+</head>
+<body>
+    <h1>Forms Demo</h1>
+   <form action="/tacos">
+    <input type="text" placeholder="username">
+    <input type="password" placeholder="password">
+    <input type="color" >
+    <input type="number" placeholder="enter a number">
+    <input type="time">
+
+    <h1>Demo 2</h1>
+    <form action="/tacos">
+        http://127.0.0.1:5500/tacos?username=nelo&password=nelo&color=%23d96d6d&num=22
+    <p>
+        <button type="button">enter a button</button>
+        </p>
+        <p>
+        <label for="username">Enter a Username:</label>
+    <input id="username" type="text" placeholder="username" name="username">
+    </p>
+    <p>
+    <label for="password">Enter a password</label>
+   <input type="password" id="password" placeholder="password" name="password">
+    </p>
+    <p>
+<label for="color">Enter a color</label>
+    <input id="color" type="color" name="color" >
+    </p>
+    <p>
+    <label for="number">Enter  number</label>
+    <input id="number" type="number" placeholder="enter a number" name="num">
+    </p>
+    <button>submit</button>
+    <input type="button" value="submit">
+   
+   </form>
+   <hr>
+   <button>not inside form</button>
+
+   <h2>hijacking  searches</h2>
+   <h3>search reddit</h3>
+<form action="https://www.reddit.com/search">
+<input type="text" name="q">
+<button>search reddit</button>
+</form>
+
+<hr>
+<h3>search google</h3>
+<form action="https://www.google.com/search">
+<input type="text" name="q">
+<button>hijacking  google search</button>
+</form>
+
+<hr>
+<h2>More Inputs</h2>
+<form action="/birds">
+<p>
+    <label for="agree">i agree to all</label>
+<input type="checkbox" name="agree_tos" id="agree" checked>
+</p>
+<p>
+<input type="checkbox" name="agree_tos" id="agree">
+<label for="agree">i agree to all</label>
+</p>
+<hr>
+<p>
+    <label for="XS">Extra small</label>
+<input type="radio" name="size" id="XS" value="XS">
+<label for="XL">Extra large</label>
+<input type="radio" name="size" id="XL" value="XL">
+    <label for="XXL">Extra extra large</label>
+<input type="radio" name="size" id="XXL" value="XXL">
+</p>
+<button>search</button>
+<hr>
+<h3>select options</h3>
+<label for="food menu">please select an entree</label>
+<select name="meal" id="food menu">
+<option value="fish">fish</option>
+<option value="veg">vegetables</option>
+<option value="beef">beef</option>
+</select>
+<button>submit</button>
+<label for="cheese">amount of cheese</label>
+<input type="range" name="num" id="cheese" min="1" max="100" value="72">
+
+<hr>
+<label for="requests?">any special requests?</label>
+<br> 
+<textarea name="request" id="requests?" rows="5" cols="20" placeholder="type in the box.."></textarea>
+<button>submit</button>
+<h2>Validations Demo</h2>
+<form action="/dummy">
+    <label for="first name">Enter first name</label>
+<input type="text" name="first name" id="first name" required>
+<hr>
+<label for="username">Username</label>
+<input type="text" name="username" id="username" minlength="5" maxlength="10" required placeholder="username">
+<button>submit</button>
+<hr>
+<hr>
+
+
+
+
+
+
+
+</form>
+
+
+</form>
+
+
+    
+</body>
+</html>

@@ -1,0 +1,17 @@
+h1{color: green; background-color: pink;}
+p {color: olive;}
+section {height: 500px;
+    width: 500px;
+    background-color: maroon;
+}
+#orangefish {
+    width: 50%;
+    height: 50%;
+    background-color: goldenrod;
+    opacity: 0.4; 
+    border-radius: 50px; 
+    padding: 50px; margin: 65px;
+    border-width:20px;
+    border-color: blue;
+    border-style: dotted;
+}

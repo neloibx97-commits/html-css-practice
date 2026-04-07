@@ -1,0 +1,163 @@
+*{
+    margin: 0
+    padding 0;
+    box-sizing: border-box;}  
+
+
+.all-food{
+box-sizing: border-box;
+margin: 20px;
+font-family:'Times New Roman', Times, serif;
+background: linear-gradient(45deg, white, palegoldenrod, lightgreen);
+padding: 20px;
+}
+
+/* body{background: #f4fdf4;
+} */
+
+header{
+width: 100%;
+padding: 30px;
+display: flex;
+justify-content:space-between;
+align-items: center;
+}
+
+.foodie{
+font-size: 28px;
+font-weight: bold;
+box-shadow: 10px;
+text-shadow: 2px 1px paleturquoise;
+}
+
+/* nav a{
+margin: 15px;
+text-decoration: none;
+color: #333;
+font-size: 15px;
+text-shadow: 1px 1px peachpuff;
+} */
+
+nav ul{
+display: flex;
+justify-items:center;
+justify-content: space-between;
+align-items: center;
+list-style: none;
+gap: 50px;
+margin: 10px ;
+}
+a{text-decoration: none;
+color: blueviolet; text-shadow: 1px 2px yellow;}
+
+
+ul a:hover {color: red; background-color: peachpuff; border-radius: 50px; box-shadow: 1px 1px lightseagreen;}
+
+.signupbtn{
+background-color: whitesmoke;
+border: 1px solid palegoldenrod;
+padding: 6px;
+border-radius: 21px;
+cursor:pointer;
+margin-right: 30px;
+padding: 10px;
+font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+font-weight: bolder;
+text-shadow: 2px 2px gold;
+
+}
+.signupbtn:hover {background-color: navajowhite;}
+.nothingbtn{
+    background-color: whitesmoke;
+border: 1px solid palegoldenrod;
+padding: 15px;
+border-radius: 50px;
+margin-left: 20px; 
+}
+
+#ntn{ 
+   border: 1px; 
+    margin-left: 0%;
+   background-color: whitesmoke;
+border: 1px solid palegoldenrod;
+padding: 15px;
+border-radius: 50px;
+}
+/* Hero div */
+.hero {
+display: flex;
+justify-content: space-between;
+align-items: center;
+padding: 60px;
+position:relative;
+overflow:hidden;
+
+}
+.text-box{
+max-width: 600px;
+max-height: 600px;
+
+}
+.Hungry{margin: auto;
+padding: 2px;
+border-style: solid;
+margin: 2px;
+padding: 10px;
+border-radius: 50px;
+width: 80px;
+background-color: palegoldenrod;
+text-align: center;
+}
+
+.text-box h1{
+font-size: 60px;
+font-weight: bold;
+margin-bottom: 15px;
+text-shadow: 2px 1px grey;
+}
+.text-box p{
+font-size: 15px;
+line-height: 1.5;
+margin: 15px;
+max-width: 500px;
+font-weight:normal;
+}
+.btns button{
+padding: 18px;
+border: 1px;
+font-size:14px;
+cursor:pointer;
+border-radius: 10px;
+margin: 15px;
+}
+.order{
+background-color: palegreen;
+color: black;
+margin-right: 10px;
+border-radius: 3px;
+}
+.order:hover{color: indianred; background-color: aquamarine;}
+
+.explore{
+background-color:bisque;
+border-style: solid;
+border-radius: 3px;
+color: black;
+}
+.explore:hover{color: indianred; background-color:aquamarine;}
+
+.bigimg img{
+/* box-sizing: border-box; */
+border: 8px solid palegreen;
+overflow: hidden;
+display: flex;
+align-items:center center;
+justify-items: center;
+border-radius: 50%;
+margin-top: 32%;
+opacity: 80%;
+/* transform: scale(1); */
+/* width:250px;
+height: 250px; */
+
+}

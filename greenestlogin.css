@@ -1,0 +1,43 @@
+h1{ text-align: center;
+    font-size: xx-large;
+color: aqua;
+background-color:palevioletred;
+margin:5%;
+text-decoration:  orangered dotted; transition: 2s;}
+
+h1:hover{color: blueviolet;background-color: chartreuse; font-size: x-large; font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif; transition: ease-in 2s;}
+
+/* .media{
+    width:400px;
+    height: 400px;
+    background-size: cover;
+background: linear-gradient(to left yellow, pink, gold);} */
+
+h2{
+color: brown;
+background-color: grey;
+#wave{background-color:coral;}
+#wave:hover {background-color: lightseagreen;}
+}
+h2:hover{ color: aqua; background-color: darkgreen; transition: ease-out 1s;}
+h2::first-letter {color: yellow;}
+
+ #email {background-color: cornsilk; color: blueviolet; border-radius: 20px; height: 30px; transition: ease-in 2s;}
+#email:hover {background-color: yellow;}
+#password {background-color: cornsilk; color: blueviolet; border-radius: 20px; height: 30px;}
+#password:hover{background-color: yellow;}
+#reset {color: darkred; background-color: aquamarine;}
+#reset:hover{background-color: peachpuff; color: black;}
+
+
+#signup {background-color: peru; color: bisque ;}
+ #signup:hover {background-color: darkblue;}
+ #login {background-color: peru ; color:bisque ;}
+#login:hover {background-color: crimson; color: black;}
+
+
+
+
+
+
+
